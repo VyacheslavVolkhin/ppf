@@ -447,7 +447,6 @@ section.page-top {
 }
 .section-bg-box {
 	position: relative;
-	z-index: 2;
 	padding: 30px 0;
 	color: #fff;
 	margin-bottom: var(--sectionMargin);
@@ -736,6 +735,27 @@ section.page-top {
 			&:not(:hover) {
 				color: inherit;
 			}
+		}
+	}
+}
+.header_custom {
+	z-index: 100;
+}
+.dropdown-submnenu-wrap {
+	z-index: 90;
+	li {
+		&:before {
+			display: none;
+		}
+	}
+	.btn-menu {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		.button-ico {
+			width: 32px;
+			height: 32px;
+			flex-shrink: 0;
 		}
 	}
 }

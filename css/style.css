@@ -473,7 +473,6 @@ section.page-top h1:last-child {
 }
 .section-bg-box {
   position: relative;
-  z-index: 2;
   padding: 30px 0;
   color: #fff;
   margin-bottom: var(--sectionMargin);
@@ -767,6 +766,28 @@ section.page-top h1:last-child {
 .info-box a[href*="tel"]:not(:hover),
 .info-box a[href*="mailto"]:not(:hover) {
   color: inherit;
+}
+.header_custom {
+  z-index: 100;
+}
+.dropdown-submnenu-wrap {
+  z-index: 90;
+}
+.dropdown-submnenu-wrap li:before {
+  display: none;
+}
+.dropdown-submnenu-wrap .btn-menu {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+      align-items: center;
+  gap: 10px;
+}
+.dropdown-submnenu-wrap .btn-menu .button-ico {
+  width: 32px;
+  height: 32px;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
 }
 @media (max-width: 991px) {
   .sertificats-slider-box .slider-wrap {
